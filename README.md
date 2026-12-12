@@ -1,5 +1,6 @@
 Enterprise Dual-ISP Network Design with HSRP & VLAN Segmentation
 
+<img width="1409" height="650" alt="image" src="https://github.com/user-attachments/assets/8e51c307-c46d-4ec1-b11b-4df7621b47ff" />
 
 📘 Project Overview
 
